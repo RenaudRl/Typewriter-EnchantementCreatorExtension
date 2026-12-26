@@ -41,7 +41,7 @@ The command name (`commandName`), the permission (`adminPermission`) and the mes
 
 ## Requirements
 
-- Typewriter engine `0.9.0-beta-177`, on **Paper**.
+- Typewriter engine `0.9.0-beta-178`, on **Paper**.
 - Typewriter **Basic** extension.
 
 ## Building
